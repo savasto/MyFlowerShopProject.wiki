@@ -1,6 +1,8 @@
 Endpoints
 
 [GETAllPlants](http://localhost:8080/api/v1/plants/getAllPlants)
+
+
 http://localhost:8080/api/v1/plants/getAllPlants
 [
 
