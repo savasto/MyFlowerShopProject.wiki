@@ -79,3 +79,18 @@ http://localhost:8080/api/v1/plants/getPlantById/3b5ed38b-8aa1-4bf7-972d-91cd320
     "plantColor": "red",
     "plantOrigin": "Holland"
 }`
+
+***
+
+DELETE deletePlantById
+
+http://localhost:8080/api/v1/plants/deletePlantById/6fd9b62d-144a-48b9-beb7-8a027829816c
+
+{
+
+    "id": "6fd9b62d-144a-48b9-beb7-8a027829816c",
+    "plantName": "rose",
+    "plantColor": "red",
+    "plantOrigin": "Holland"
+}
+
