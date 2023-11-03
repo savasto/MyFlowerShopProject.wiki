@@ -67,3 +67,15 @@ http://localhost:8080/api/v1/plants/getAllPlants
         "plantOrigin": "Holland"
     }
 ]
+***
+GET getPlantById
+
+http://localhost:8080/api/v1/plants/getPlantById/3b5ed38b-8aa1-4bf7-972d-91cd320d85a4
+
+`{
+
+    "id": "3b5ed38b-8aa1-4bf7-972d-91cd320d85a4",
+    "plantName": "rose",
+    "plantColor": "red",
+    "plantOrigin": "Holland"
+}`
