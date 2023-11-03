@@ -50,6 +50,10 @@ Model
 ***
 Iterations
 
+1. https://github.com/savasto/MyFlowerShopProject/tree/master/demo  - Version 0.2 of MyFlowerShop activity logs corrected
+
+2. 
+
 ***
 Endpoints
 
