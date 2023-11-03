@@ -86,11 +86,101 @@ DELETE deletePlantById
 
 http://localhost:8080/api/v1/plants/deletePlantById/6fd9b62d-144a-48b9-beb7-8a027829816c
 
+   {
+
+        "id": "1111",
+        "plantName": "rose",
+        "plantColor": "red-yellow",
+        "plantOrigin": "Cuba"
+    }
+
+***
+POST http://localhost:8080/api/v1/plants/createPlant
+body -raw-JSON - Send
 {
 
-    "id": "6fd9b62d-144a-48b9-beb7-8a027829816c",
-    "plantName": "rose",
-    "plantColor": "red",
-    "plantOrigin": "Holland"
-}
+        "id": "1111",
+        "plantName": "rose",
+        "plantColor": "red-yellow",
+        "plantOrigin": "Cuba"
+    }
+
+
+http://localhost:8080/api/v1/plants/getAllPlants
+ {
+
+        "id": "46e26454-6be2-4769-8e01-ada659af2666",
+        "plantName": "rose",
+        "plantColor": "red",
+        "plantOrigin": "Holland"
+    },
+    {
+        "id": "da0538cd-660a-4a4f-89d6-a14be416bbc1",
+        "plantName": "lily",
+        "plantColor": "rose",
+        "plantOrigin": "Holland"
+    },
+    {
+        "id": "d0745d48-7a44-46f6-ab5c-f07c9f01b845",
+        "plantName": "iris",
+        "plantColor": "violet",
+        "plantOrigin": "Holland"
+    },
+    {
+        "id": "5f4d3e73-d54d-4811-a49d-c29edb246c67",
+        "plantName": "sunflower",
+        "plantColor": "yellow",
+        "plantOrigin": "Holland"
+    },
+    {
+        "id": "cacae4a6-13ee-4066-8060-4c467a82f8a6",
+        "plantName": "rose",
+        "plantColor": "white",
+        "plantOrigin": "Holland"
+    },
+    {
+        "id": "bcce6598-f545-4152-bdec-273394aa2776",
+        "plantName": "violet",
+        "plantColor": "violet",
+        "plantOrigin": "Germany"
+    },
+    {
+        "id": "9cc8baee-6276-4a6a-a122-e76494b761ca",
+        "plantName": "jasmine",
+        "plantColor": "white",
+        "plantOrigin": "Holland"
+    },
+    {
+        "id": "21580d4e-ad2e-41ef-baad-9de7eb32c9af",
+        "plantName": "lotus",
+        "plantColor": "rose",
+        "plantOrigin": "Holland"
+    },
+    {
+        "id": "ed4b90dc-103d-41cb-9bca-b6d8526f415e",
+        "plantName": "tulip",
+        "plantColor": "black",
+        "plantOrigin": "Germany"
+    },
+    {
+        "id": "363f66a6-83bd-4daa-8c36-7e2ecc4448a6",
+        "plantName": "tulip",
+        "plantColor": "red",
+        "plantOrigin": "Holland"
+    },
+    {
+        "id": "1111",
+        "plantName": "rose",
+        "plantColor": "red",
+        "plantOrigin": "Holland"
+    },
+    { 
+        "id": "1111",                  //new Plant created
+        "plantName": "rose",
+        "plantColor": "red-yellow",
+        "plantOrigin": "Cuba"
+    }
+]
+
+
 
