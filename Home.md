@@ -53,7 +53,7 @@ Iterations
 
 1. https://github.com/savasto/MyFlowerShopProject/tree/master/demo  - Version 0.2 of MyFlowerShop activity logs corrected
 
-2. 
+2. https://github.com/savasto/MyFlowerShopProject/tree/master/demo2 - Version 1.0 Plant Service with ArrayList, PlantRestController with CRUD
 
 ***
 Endpoints
