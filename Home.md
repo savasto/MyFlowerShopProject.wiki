@@ -71,6 +71,6 @@ Iterations
 
 ***
 Endpoints
-(https://elements.getpostman.com/redirect?entityId=19939144-9469f6fe-60f5-4339-84af-e506bce7ba2d&entityType=collection)
+
 ***
 Tools and Libraries
