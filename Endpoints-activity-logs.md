@@ -1,85 +1,17 @@
 [activity/logs](http://localhost:8080/activity/logs)
-
-<!DOCTYPE html>
 <html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Logs Domain</title>
-</head>
 <body>
-<h4>Logs Domain</h4>
-<p  >Fri Nov 03 11: 30: 20 CET 2023</p>
+<!--StartFragment--><h4 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Logs Domain</h4><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Tue Nov 07 20:28:21 CET 2023</p><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Total logs: 7</p>
 
-<p  >Total logs: 5</p>
+edfc8b81-e754-4c85-aa3a-80ba756de91b | 0:0:0:0:0:0:0:1 | getAllPlants | anonymous | 2023-11-07 20:23:18.823 | success | /api/v1/plants/getAllPlants | plants | 1.0 | GET
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+5896a40e-6286-4ada-bcd3-b5fc8d6425c0 | 0:0:0:0:0:0:0:1 | getAllPlants | anonymous | 2023-11-07 20:23:37.313 | success | /api/v1/plants/getAllPlants | plants | 1.0 | GET
+de05e50d-181e-40e2-85db-cdcea079c715 | 0:0:0:0:0:0:0:1 | createPlant | anonymous | 2023-11-07 20:23:57.825 | success | api/v1/plants/createPlant | plants | 1.0 | POST
+d3a13aed-e04f-4e9b-99bc-422c1610bdd5 | 0:0:0:0:0:0:0:1 | getAllPlants | anonymous | 2023-11-07 20:24:07.047 | success | /api/v1/plants/getAllPlants | plants | 1.0 | GET
+d2abcac6-d567-4e40-97de-5e1121d36235 | 0:0:0:0:0:0:0:1 | deletePlantById | anonymous | 2023-11-07 20:27:01.342 | success | api/v1/plants/deletePlantById | plants | 1.0 | DELETE
+b53db534-7e15-4b88-8273-0d5f7be3b943 | 0:0:0:0:0:0:0:1 | getAllPlants | anonymous | 2023-11-07 20:27:06.491 | success | /api/v1/plants/getAllPlants | plants | 1.0 | GET
+453e63c8-bc8e-4061-9050-dac39d71b599 | 0:0:0:0:0:0:0:1 | getPlantById | anonymous | 2023-11-07 20:27:44.518 | success | api/v1/plants/getPlantById | plants | 1.0 | GET
 
-<table>
-    <tr>
-        <td>7e3cf448-bdc2-44fb-9c5c-10002d07ac67</td>
-        <td>0: 0: 0: 0: 0: 0: 0: 1</td>
-        <td>getAllPlants</td>
-        <td>anonymous</td>
-        <td>2023-11-03 11: 21: 27.067</td>
-        <td>success</td>
-        <td>/api/v1/plants/getAllPlants</td>
-        <td>plants</td>
-        <td>1.0</td>
-        <td>GET</td>
-
-    </tr>
-    <tr>
-        <td>e3daec25-90f6-48b9-8b9e-1b73540adeb5</td>
-        <td>0: 0: 0: 0: 0: 0: 0: 1</td>
-        <td>getAllPlants</td>
-        <td>anonymous</td>
-        <td>2023-11-03 11: 21: 29.822</td>
-        <td>success</td>
-        <td>/api/v1/plants/getAllPlants</td>
-        <td>plants</td>
-        <td>1.0</td>
-        <td>GET</td>
-
-    </tr>
-    <tr>
-        <td>a7ae980b-c7e6-4890-80be-375898f329f4</td>
-        <td>0: 0: 0: 0: 0: 0: 0: 1</td>
-        <td>getAllPlants</td>
-        <td>anonymous</td>
-        <td>2023-11-03 11: 21: 34.629</td>
-        <td>success</td>
-        <td>/api/v1/plants/getAllPlants</td>
-        <td>plants</td>
-        <td>1.0</td>
-        <td>GET</td>
-
-    </tr>
-    <tr>
-        <td>f021b071-e286-4fbb-9ba9-e5e7f32a39ef</td>
-        <td>0: 0: 0: 0: 0: 0: 0: 1</td>
-        <td>getAllPlants</td>
-        <td>anonymous</td>
-        <td>2023-11-03 11: 23: 19.088</td>
-        <td>success</td>
-        <td>/api/v1/plants/getAllPlants</td>
-        <td>plants</td>
-        <td>1.0</td>
-        <td>GET</td>
-
-    </tr>
-    <tr>
-        <td>6e10f886-26b1-41ce-8e90-7ee7014ebef8</td>
-        <td>0: 0: 0: 0: 0: 0: 0: 1</td>
-        <td>getAllPlants</td>
-        <td>anonymous</td>
-        <td>2023-11-03 11: 29: 57.446</td>
-        <td>success</td>
-        <td>/api/v1/plants/getAllPlants</td>
-        <td>plants</td>
-        <td>1.0</td>
-        <td>GET</td>
-
-    </tr>
-</table>
-
+<!--EndFragment-->
 </body>
 </html>
