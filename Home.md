@@ -55,6 +55,8 @@ Iterations
 
 2. https://github.com/savasto/MyFlowerShopProject/tree/master/demo2 - Version 1.0 Plant Service with ArrayList, PlantRestController with CRUD
 
+3. https://github.com/savasto/MyFlowerShopProject/tree/master/demo3 - Version 2.0 Only Class Plant with H2 and CRUD, PUT to check
+
 ***
 Endpoints
 
