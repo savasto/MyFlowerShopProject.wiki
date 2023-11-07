@@ -7,7 +7,19 @@ Project Summary
 UML of Project [MyFlowerShop UML](https://www.mermaidchart.com/app/projects/3d6d9caa-829d-408d-a615-07ad7570f5bf/diagrams/7ce221dc-d729-4535-bf8e-c321180a362f/version/v0.1/edit)
 
 ***
-Domains
+**Domains**
+
+Model
+
+Controller
+
+RestController
+
+Repository
+
+Service
+
+Utilities
 
 ***
 Model
@@ -59,10 +71,6 @@ Iterations
 
 ***
 Endpoints
-
-Полный список доступных эндпоинтов с описанием каждого из них.
-Примеры запросов и ответов для каждого эндпоинта.
-Обязательные и необязательные параметры запросов.
-Примеры путей URL для эндпоинтов.
+(https://elements.getpostman.com/redirect?entityId=19939144-9469f6fe-60f5-4339-84af-e506bce7ba2d&entityType=collection)
 ***
 Tools and Libraries
