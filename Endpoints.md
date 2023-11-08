@@ -1,10 +1,10 @@
-Endpoints Plant
+Endpoints Plant https://documenter.getpostman.com/view/19939144/2s9YXiY1rv
 
 GETAllPlants 
 
 Description: Retrieve a list of all available plants in the flower shop.
 
-http://localhost:8080/api/v1/plants/getAllPlants
+http://localhost:8090/api/v1/plants/getAllPlants
 
 
 
@@ -73,7 +73,7 @@ http://localhost:8080/api/v1/plants/getAllPlants
 GET getPlantById
 Description: Retrieve details of a specific plant by its ID.
 
-http://localhost:8080/api/v1/plants/getPlantById/3b5ed38b-8aa1-4bf7-972d-91cd320d85a4
+http://localhost:8090/api/v1/plants/getPlantById/{id}
 
 `{
 
@@ -89,7 +89,7 @@ DELETE deletePlantById
 
 Description: Delete a plant by its ID.
 
-http://localhost:8080/api/v1/plants/deletePlantById/6fd9b62d-144a-48b9-beb7-8a027829816c
+http://localhost:8090/api/v1/plants/deletePlantById/{id}
 
 
    {
@@ -104,7 +104,7 @@ http://localhost:8080/api/v1/plants/deletePlantById/6fd9b62d-144a-48b9-beb7-8a02
 
 POST createPlant 
 Description: Create a new plant.
-http://localhost:8080/api/v1/plants/createPlant
+http://localhost:8090/api/v1/plants/createPlant
 body -raw-JSON - Send
 
 
@@ -119,7 +119,7 @@ body -raw-JSON - Send
 
 PUT updatePlant/id
 
-http://localhost:8090/api/v1/plants/updatePlant/5555
+http://localhost:8090/api/v1/plants/updatePlant/{id}
 Description: Update the details of a specific plant.
 
  {
