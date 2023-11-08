@@ -192,8 +192,8 @@ Description: Update the details of a specific plant.
     { 
         "id": "1111",                  //**Plant updated**
         "plantName": "rose",
-        "plantColor": "**red-yellow**",
-        "plantOrigin": "**Cuba**"
+        "plantColor": "red-yellow",
+        "plantOrigin": "Cuba"
     }
 ]
 
