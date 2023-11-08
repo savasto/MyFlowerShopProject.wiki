@@ -100,6 +100,7 @@ http://localhost:8080/api/v1/plants/deletePlantById/6fd9b62d-144a-48b9-beb7-8a02
 ***
 POST http://localhost:8080/api/v1/plants/createPlant
 body -raw-JSON - Send
+
 {
 
         "id": "1111",
