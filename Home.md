@@ -76,3 +76,9 @@ Model
 
 ***
 ### Tools and Libraries
+
+Java Spring Boot: The backend framework for building the API.
+
+RESTful principles: Follows best practices for designing a RESTful API.
+
+JSON: Data is exchanged in JSON format.
