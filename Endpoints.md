@@ -1,14 +1,14 @@
 Endpoints Plant
 
-[GETAllPlants](http://localhost:8080/api/v1/plants/getAllPlants)
+GETAllPlants 
 
 Description: Retrieve a list of all available plants in the flower shop.
 
-
 http://localhost:8080/api/v1/plants/getAllPlants
-[
 
-    {
+
+
+    [{
         "id": "6b1da367-2e3c-4164-92d0-738e30b35b92",
         "plantName": "rose",
         "plantColor": "red",
@@ -101,9 +101,12 @@ http://localhost:8080/api/v1/plants/deletePlantById/6fd9b62d-144a-48b9-beb7-8a02
     }
 
 ***
-POST http://localhost:8080/api/v1/plants/createPlant
-body -raw-JSON - Send
+
+POST createPlant 
 Description: Create a new plant.
+http://localhost:8080/api/v1/plants/createPlant
+body -raw-JSON - Send
+
 
 
 {       "id": "1111",
@@ -113,10 +116,14 @@ Description: Create a new plant.
     }
 
 
-http://localhost:8080/api/v1/plants/getAllPlants
 
+PUT updatePlant/id
+
+http://localhost:8090/api/v1/plants/updatePlant/5555
+Description: Update the details of a specific plant.
 
  {
+
         "id": "46e26454-6be2-4769-8e01-ada659af2666",
         "plantName": "rose",
         "plantColor": "red",
@@ -178,15 +185,15 @@ http://localhost:8080/api/v1/plants/getAllPlants
     },
     {
         "id": "1111",
-        "plantName": "rose",
+        "plantName": "rose",         //**new Plant created**
         "plantColor": "red",
         "plantOrigin": "Holland"
     },
     { 
-        "id": "1111",                  //**new Plant created**
+        "id": "1111",                  //**Plant updated**
         "plantName": "rose",
-        "plantColor": "red-yellow",
-        "plantOrigin": "Cuba"
+        "plantColor": "**red-yellow**",
+        "plantOrigin": "**Cuba**"
     }
 ]
 
