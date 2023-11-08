@@ -1,6 +1,8 @@
-Endpoints
+Endpoints Plant
 
 [GETAllPlants](http://localhost:8080/api/v1/plants/getAllPlants)
+
+Description: Retrieve a list of all available plants in the flower shop.
 
 
 http://localhost:8080/api/v1/plants/getAllPlants
@@ -69,6 +71,7 @@ http://localhost:8080/api/v1/plants/getAllPlants
 ]
 ***
 GET getPlantById
+Description: Retrieve details of a specific plant by its ID.
 
 http://localhost:8080/api/v1/plants/getPlantById/3b5ed38b-8aa1-4bf7-972d-91cd320d85a4
 
