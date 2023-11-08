@@ -87,7 +87,10 @@ http://localhost:8080/api/v1/plants/getPlantById/3b5ed38b-8aa1-4bf7-972d-91cd320
 
 DELETE deletePlantById
 
+Description: Delete a plant by its ID.
+
 http://localhost:8080/api/v1/plants/deletePlantById/6fd9b62d-144a-48b9-beb7-8a027829816c
+
 
    {
 
@@ -100,10 +103,10 @@ http://localhost:8080/api/v1/plants/deletePlantById/6fd9b62d-144a-48b9-beb7-8a02
 ***
 POST http://localhost:8080/api/v1/plants/createPlant
 body -raw-JSON - Send
+Description: Create a new plant.
 
-{
 
-        "id": "1111",
+{       "id": "1111",
         "plantName": "rose",
         "plantColor": "red-yellow",
         "plantOrigin": "Cuba"
@@ -111,8 +114,9 @@ body -raw-JSON - Send
 
 
 http://localhost:8080/api/v1/plants/getAllPlants
- {
 
+
+ {
         "id": "46e26454-6be2-4769-8e01-ada659af2666",
         "plantName": "rose",
         "plantColor": "red",
@@ -179,7 +183,7 @@ http://localhost:8080/api/v1/plants/getAllPlants
         "plantOrigin": "Holland"
     },
     { 
-        "id": "1111",                  //new Plant created
+        "id": "1111",                  //**new Plant created**
         "plantName": "rose",
         "plantColor": "red-yellow",
         "plantOrigin": "Cuba"
