@@ -2,7 +2,7 @@ Welcome to the MyFlowerShopProject wiki!
 
 ### Project Summary
 
-The Flower Shop REST API is a web service built using Java Spring Boot, designed to manage information about plants and bouquets for a flower shop. This API allows clients to perform various operations, such as retrieving details about plants, creating bouquets, and more. It follows RESTful principles, making it easy to integrate into various applications.
+The Flower Shop REST API is a web service built using Java Spring Boot, designed to manage information about plants and bouquets for a flower shop. This API allows clients to perform various operations, such as retrieving details about plants, creating bouquets, and more. It follows RESTful principles, making it easy to integrate into various applications. This API can be extended to include additional features, such as order management, customer accounts, and more, to create a comprehensive flower shop solution.
 
 ***
 ### UML of Project [MyFlowerShop UML](https://www.mermaidchart.com/app/projects/3d6d9caa-829d-408d-a615-07ad7570f5bf/diagrams/7ce221dc-d729-4535-bf8e-c321180a362f/version/v0.1/edit)
@@ -71,7 +71,9 @@ Model
 3. https://github.com/savasto/MyFlowerShopProject/tree/master/demo3 - Version 2.0 Only Class Plant with H2 and CRUD, PUT to check
 
 ***
-### [Endpoints Plants](https://github.com/savasto/MyFlowerShopProject/wiki/Endpoints)
+[Endpoints Plants](https://github.com/savasto/MyFlowerShopProject/wiki/Endpoints)
+
+[Endpoint ActivityLogs](https://github.com/savasto/MyFlowerShopProject/wiki/Endpoints-activity-logs)
 
 
 ***
