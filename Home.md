@@ -36,6 +36,8 @@ Model
     private String plantOrigin;
 `
 ***
+The "Activity Logs" feature in the REST API is a valuable component that helps in monitoring and tracking incoming requests and their associated headers. By logging activity, you can gain insights into how the API is being used, diagnose issues, and improve the overall performance and security of your service.
+
 **ActivityLog**
 
 `  private String id;
